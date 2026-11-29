@@ -2,6 +2,51 @@
   "$schema_note": "Lives at https://doospend.com/changelog.json. Deploy alongside the rest of the docs (cp docs/*.json ../doospend-docs/ && git push). The DooSpend iOS app fetches this on launch and shows WhatsNewSheet whenever lastSeenVersion != version. To skip showing a release (e.g. patch with no user-visible changes), just omit its entry from the versions array. Every entry MUST carry an \"en\" object (title/date/items) — the app shows it when the user picks English; without it the popup falls back to Thai.",
   "versions": [
     {
+      "version": "3.4.0",
+      "date": "30 พฤศจิกายน 2569",
+      "title": "📊 สรุปรายการประจำ มีกราฟแท่ง\n📅 ปฏิทินโชว์รายการจดล่วงหน้า",
+      "highlights": [
+        {
+          "icon": "📊",
+          "title": "สรุปรายการประจำ มีกราฟแท่งเทียบปีก่อน",
+          "detail": "เห็นแต่ละเดือนเทียบกับเดือนเดียวกันของปีก่อน"
+        },
+        {
+          "icon": "📅",
+          "title": "ปฏิทินหน้ารายการโชว์รายการจดล่วงหน้า",
+          "detail": "เลื่อนไปดูเดือนข้างหน้าได้"
+        }
+      ],
+      "items": [
+        "👆 กระเป๋า: กดค้างแถวบัญชีเพื่อแก้ไข",
+        "🗓 สุทธิสิ้นเดือนนับรายการที่ยืนยันล่วงหน้าแล้ว",
+        "🌙 เปิดแอปค้างข้ามคืน หน้าจอขยับตามวันใหม่เอง",
+        "✨ ปรับการแสดงผลและแก้บั๊กหลายจุด"
+      ],
+      "en": {
+        "date": "30 November 2026",
+        "title": "📊 Recurring summary with bar chart\n📅 Calendar shows planned entries",
+        "highlights": [
+          {
+            "icon": "📊",
+            "title": "Recurring summary with a bar chart vs last year",
+            "detail": "See each month against the same month a year ago"
+          },
+          {
+            "icon": "📅",
+            "title": "Transactions calendar shows planned entries",
+            "detail": "Move ahead to see the months to come"
+          }
+        ],
+        "items": [
+          "👆 Wallet: press and hold an account to edit it",
+          "🗓 End-of-month net counts entries you confirmed ahead of time",
+          "🌙 Leave the app open overnight and the screen follows the new day",
+          "✨ Display tweaks and bug fixes"
+        ]
+      }
+    },
+    {
       "version": "3.3.0",
       "date": "24 พฤศจิกายน 2569",
       "title": "🔔 จดอัตโนมัติจากแจ้งเตือนธนาคาร\n⌚ Apple Watch",

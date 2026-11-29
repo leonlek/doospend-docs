@@ -224,6 +224,7 @@ h2:hover .anc,h3:hover .anc,.anc:focus{opacity:1}
 
 <h3 id="bringing-data-in-from-elsewhere">Bringing data in from elsewhere<a class="anc" href="#bringing-data-in-from-elsewhere" aria-label="link">#</a></h3>
 <p><strong>CSV / Excel</strong> (exported from another app, including Excel files saved on Windows) — read entirely on your device, no AI, always free and unlimited. Go to <strong>Move from another app</strong> → pick the file → map the columns → the rows queue up in <strong>Review</strong>. If the file has a category you don't have yet, you can create it right there on the mapping screen.</p>
+<p><strong>Files with no type (income/expense) column</strong> — when the amounts are both positive and negative (a bank export), positive amounts are logged as income and negative as expenses · when every amount has the same sign, everything is logged as an expense and you can switch rows to income in <strong>Review</strong> · <strong>rows in another currency</strong> (the file has a currency column): the mapping screen shows an <strong>Exchange rates</strong> card where you enter a rate per currency (e.g. 1 USD = ฿35.20 · 100 JPY = ฿23.50); the app converts to your book's currency and keeps the original amount on the entry · a currency with no rate is not imported, and the app shows how many rows were skipped · <strong>account names in the file</strong> match an account in the app only when the whole name is the same</p>
 <p><strong>Credit card statement (PDF)</strong> → the AI breaks the whole statement into entries in one pass (scanned PDFs and password-protected PDFs are supported) → you choose which ones to import. Use the real PDF from your bank's e-mail if you can — the amounts read far more accurately than a screenshot. <strong>The first one is free for everyone</strong>; repeat imports are Pro. A file that needs Pro says so in the Review list, and if you upgrade later you can carry on from the same entry — no need to share the file again.</p>
 
 <h3 id="balance-carried-over">Balance carried over (starting mid-way)<a class="anc" href="#balance-carried-over" aria-label="link">#</a></h3>
@@ -463,6 +464,7 @@ turn on the <strong>monthly summary notification</strong> in Settings → Notifi
 <ul>
   <li><strong>Line</strong> — end-of-day balance (credit cards: amount owed) · drag across the chart to see a day · the line under the title shows how much it rose or fell in the range</li>
   <li><strong>Bars</strong> — money in/out per period (cards: spent/paid) · nothing tapped = total for the range · <strong>bars leave out transfers between your accounts</strong>, shown on a separate gray line — so bars and line can differ when you transfer</li>
+  <li><strong>3 mo · 6 mo · 1 yr</strong> — counted in whole financial months including the current one (3 mo in late November = September, October, November), so every bar is a full month</li>
   <li>Ranges: This month (daily) · 3M · 6M · 1Y (by financial month) · All (over 24 months = by financial year)</li>
   <li>Future-dated entries aren't counted until their day · the whole-wallet growth chart is <strong>Pro</strong></li>
 </ul>
@@ -579,6 +581,7 @@ turn on the <strong>monthly summary notification</strong> in Settings → Notifi
     <tr><td>Free (in the Set aside sheet)</td><td>49,800 − goal 5,000 − card balance 2,000 · bills not taken out yet</td><td><strong>฿42,800</strong></td></tr>
   </tbody>
 </table>
+<p><strong>If what's set aside adds up to more than the money you have</strong> — "Set aside" still shows every amount in full, spendable money is ฿0, and the Set aside sheet shows a "฿X short" line = set aside − money you have. For example: money ฿38,000 · goal ฿13,200 · card balances and loans ฿33,500 → set aside ฿46,700 · ฿8,700 short (Pro also counts this month's unpaid bills)</p>
 <p>Every figure comes from the same story as <a href="#one-example-every-number">One example, every number</a></p>
 <h3 id="deleting-a-goal-or-its-account">Deleting a goal, or its account<a class="anc" href="#deleting-a-goal-or-its-account" aria-label="link">#</a></h3>
 <ul>
@@ -870,6 +873,7 @@ turn on the <strong>monthly summary notification</strong> in Settings → Notifi
 
 <h3 id="backup-and-restore-export-csv">Backup &amp; restore (.json) + export CSV/PDF<a class="anc" href="#backup-and-restore-export-csv" aria-label="link">#</a></h3>
 <p>More → <strong>Backup &amp; restore</strong> writes a complete <code>.json</code> of everything to Files or iCloud Drive, and restores it back. Backup files always use the Gregorian era, so they move safely between devices whatever your calendar setting.</p>
+<p><strong>Also carried in the backup</strong> — your month start day · entries logged ahead of time · recurring rounds waiting for confirmation · rows waiting in <strong>Review</strong> from CSV/Excel files and from bank notifications · rows waiting from slips and statements are not in the file</p>
 <p><strong>Export just what you see (Pro)</strong> — on Transactions, set a filter, then open the funnel menu → <strong>Export filtered</strong> to get only the rows it shows · on a pocket, tap the export button in the top bar for every entry in that pocket</p>
 <p><strong>Attached photos</strong> — when you back up you choose whether to include photos (no photos by default): the app tells you how many and the file size first (no photos: it just backs up), and the file isn't encrypted, so anyone who has it can open it. Every copy kept on this device (your own · automatic · before a restore · before a currency change) has no photos. On iPhone, if you have too many photos to fit in one file, the app tells you first and backs up without photos. Restoring a file without photos removes the photos on this device, and the app tells you how many first.</p>
 <p><strong>Backups on this device</strong> — the copies the app keeps are listed on the Backup &amp; restore screen. iPhone also keeps an automatic copy once a day (the latest 3). Tap ⋯ on a row to <strong>Restore from this copy</strong> or <strong>Save elsewhere</strong>. They live on this device only: deleting the app removes them, and "Delete all data" removes them too.</p>
