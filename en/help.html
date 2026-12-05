@@ -204,6 +204,7 @@ h2:hover .anc,h3:hover .anc,.anc:focus{opacity:1}
   <li>Past the date it doesn't vanish — it stays visible until you confirm it or throw it away</li>
   <li>The transactions list has a <strong>Logged ahead</strong> group at the top with the real date and a countdown, e.g. "04/09/26 · in 2 days" — collapse it if you'd rather not see it</li>
   <li>Edit something on the row and tap "Later" and your edits are kept — open it again and they're still there</li>
+  <li><strong>Paid and took a slip?</strong> — when the slip looks like a duplicate of a planned entry (same amount, close dates), the slip row in Review has <strong>Merge with planned entry</strong>: the slip joins the planned entry and you confirm it yourself, so nothing gets logged twice · if several rows match (same installment amount across months), you pick the month</li>
 </ul>
 
 </section>
@@ -223,9 +224,17 @@ h2:hover .anc,h3:hover .anc,.anc:focus{opacity:1}
 </ul>
 
 <h3 id="bringing-data-in-from-elsewhere">Bringing data in from elsewhere<a class="anc" href="#bringing-data-in-from-elsewhere" aria-label="link">#</a></h3>
-<p><strong>CSV / Excel</strong> (exported from another app, including Excel files saved on Windows) — read entirely on your device, no AI, always free and unlimited. Go to <strong>Move from another app</strong> → pick the file → map the columns → the rows queue up in <strong>Review</strong>. If the file has a category you don't have yet, you can create it right there on the mapping screen.</p>
+<p><strong>CSV / Excel</strong> (exported from another app, including Excel files saved on Windows) — read entirely on your device, no AI, always free and unlimited. Go to Settings → <strong>Import Data</strong> → pick the file → map the columns → the rows queue up in <strong>Review</strong>. If the file has a category you don't have yet, you can create it right there on the mapping screen.</p>
 <p><strong>Files with no type (income/expense) column</strong> — when the amounts are both positive and negative (a bank export), positive amounts are logged as income and negative as expenses · when every amount has the same sign, everything is logged as an expense and you can switch rows to income in <strong>Review</strong> · <strong>rows in another currency</strong> (the file has a currency column): the mapping screen shows an <strong>Exchange rates</strong> card where you enter a rate per currency (e.g. 1 USD = ฿35.20 · 100 JPY = ฿23.50); the app converts to your book's currency and keeps the original amount on the entry · a currency with no rate is not imported, and the app shows how many rows were skipped · <strong>account names in the file</strong> match an account in the app only when the whole name is the same</p>
 <p><strong>Credit card statement (PDF)</strong> → the AI breaks the whole statement into entries in one pass (scanned PDFs and password-protected PDFs are supported) → you choose which ones to import. Use the real PDF from your bank's e-mail if you can — the amounts read far more accurately than a screenshot. <strong>The first one is free for everyone</strong>; repeat imports are Pro. A file that needs Pro says so in the Review list, and if you upgrade later you can carry on from the same entry — no need to share the file again.</p>
+<p id="bill-screenshot-import"><strong>Installment bills from a screenshot</strong> (e.g. SPayLater · SEasyCash) — Settings → Import Data → <strong>Installment bill (screenshot)</strong> → name the bill, pick the account you pay from → choose up to 5 screenshots → <strong>Read Images</strong> (uses AI and counts toward your AI quota) · <strong>each month in the screenshot becomes one planned entry</strong>, which doesn't count as money until you confirm it when it's due</p>
+<ul>
+  <li><strong>You can import the same bill again</strong> — choose the saved bill and read new screenshots; the app compares them month by month with the rows you already have and shows you before saving: new · changed · lower · same · confirmed · check date · for a month that has a due row but isn't in the screenshot, you choose to keep it, confirm it as an expense, or delete the row</li>
+  <li>The screenshots are read by AI — check the dates and amounts before you save; tap a row to fix it</li>
+  <li>If you already logged these installments yourself, importing them here too will double-count them</li>
+  <li><strong>Import history</strong> keeps the amounts and counts as of each import, with the screenshots · deleting a history record leaves the imported entries in place</li>
+  <li>Thai baht books only</li>
+</ul>
 
 <h3 id="balance-carried-over">Balance carried over (starting mid-way)<a class="anc" href="#balance-carried-over" aria-label="link">#</a></h3>
 <p>Just started using the app but the card already has a balance? Enter <strong>Carried-over balance</strong> when you add or edit the card and it's folded in with what you log from now on, so the outstanding figure matches your real statement from month one.</p>
@@ -245,7 +254,19 @@ h2:hover .anc,h3:hover .anc,.anc:focus{opacity:1}
 </ul>
 
 <h3 id="card-balance-off-from-bank">The card balance doesn't match the bank (interest · fees · penalties)<a class="anc" href="#card-balance-off-from-bank" aria-label="link">#</a></h3>
-<p>When the bank charges interest or a fee to your card, you didn't swipe for it, so the app can't know. To bring the balance back in line:</p>
+<p>When the bank charges interest or a fee to your card, you didn't swipe for it, so the app can't know. You can bring it back in line from the card page:</p>
+<ol>
+  <li>Tap <strong>"Doesn't match your statement? Adjust ›"</strong> under the bill card (or ⋯ → <strong>Match the statement</strong>) — the card needs its statement and due days set first</li>
+  <li>Enter the <strong>Statement amount</strong> of the latest closed statement (overpaid card: turn on <strong>Negative (overpaid)</strong>) → the app shows the difference from the app's figure → <strong>Adjust</strong></li>
+</ol>
+<ul>
+  <li>The app adds <strong>one adjustment entry</strong> on that card, dated the statement day · statement higher = an expense in Interest / fees · lower = income · <strong>excluded from spending</strong>, earns no rewards · no other account moves</li>
+  <li>Adjusting again edits the same entry (one adjustment per statement) · the bill card shows "This bill includes an adjustment of ±฿X"</li>
+  <li>If the app's figure is higher because <strong>you haven't logged a bill payment yet</strong>, use <strong>Log a ฿X bill payment instead</strong> — an adjustment won't lower the account you paid from</li>
+  <li>Only the latest closed statement can be adjusted · an adjustment from an earlier period can only be viewed or deleted · deleting it puts the bill back to what the app works out from your transactions</li>
+  <li>Free</li>
+</ul>
+<p>Or log it yourself the old way:</p>
 <ol>
   <li>Log a new expense on <strong>that card</strong> for the difference shown on your statement · set the date to when the bank charged it (usually the closing date)</li>
   <li>Tap <strong>More</strong> → turn on <strong>Excluded from spending</strong></li>
@@ -649,6 +670,7 @@ turn on the <strong>monthly summary notification</strong> in Settings → Notifi
   <li>Tap the card → the <strong>Due screen</strong>, card bills apart from other payments · as a list or a calendar · the button at the end of a row takes you to pay or to confirm</li>
   <li><strong>Overdue items and the new round both count</strong> — a recurring bill left unconfirmed for several rounds shows one row per round and every round counts, until you confirm or delete that row in Review · an overdue installment or debt payment doesn't hide this month's one (they're separate rows) · the app can't know whether you already paid an old round, so it keeps counting it rather than letting the total drop on its own</li>
   <li>"Bills still due this month" in Wallet (Pro) comes from this same screen</li>
+  <li id="due-overview"><strong>Yearly bills overview</strong> — the chart icon at the top right of the Due screen (or the row in the ⓘ sheet of "This month") · a bar chart of what's due from next month out to 12 months, cards apart from everything else + a list of months (noting yearly bills and final installments) + a "Next N months total" row · turn on <strong>Show income</strong> to see scheduled income (recurring income · money you'll be paid back · planned entries) next to what's due, and In − Out per month · scheduled items only — day-to-day spending isn't included · tap a month to open its Due screen · free</li>
 </ul>
 
 <h3 id="instalments">Installments<a class="anc" href="#instalments" aria-label="link">#</a></h3>

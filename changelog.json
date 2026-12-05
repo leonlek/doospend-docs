@@ -2,6 +2,55 @@
   "$schema_note": "Lives at https://doospend.com/changelog.json. Deploy alongside the rest of the docs (cp docs/*.json ../doospend-docs/ && git push). The DooSpend iOS app fetches this on launch and shows WhatsNewSheet whenever lastSeenVersion != version. To skip showing a release (e.g. patch with no user-visible changes), just omit its entry from the versions array. Every entry MUST carry an \"en\" object (title/date/items) — the app shows it when the user picks English; without it the popup falls back to Thai.",
   "versions": [
     {
+      "version": "3.5.0",
+      "date": "5 ธันวาคม 2569",
+      "title": "📆 ต้องจ่าย: ภาพรวม 12 เดือน\n📸 นำเข้าบิลผ่อนจากภาพหน้าจอ",
+      "highlights": [
+        {
+          "icon": "📆",
+          "title": "ต้องจ่าย: ภาพรวม 12 เดือนข้างหน้า",
+          "detail": "กราฟแท่งรายเดือน + ยอดรวม · เปิดดูคู่กับรายรับได้",
+          "link": "obligationsOverview"
+        },
+        {
+          "icon": "📸",
+          "title": "นำเข้าบิลผ่อนจากภาพหน้าจอ",
+          "detail": "เช่น SPayLater · ตรวจทุกเดือนก่อนบันทึก ดูประวัติย้อนหลังได้"
+        }
+      ],
+      "items": [
+        "💳 ปรับยอดบัตรให้ตรงกับบิลได้",
+        "🧾 รวมสลิปเข้ารายการที่จดล่วงหน้าไว้ได้",
+        "🔁 ป้าย \"อาจซ้ำ\" แม่นขึ้น สลิปคนละใบไม่ติดป้าย",
+        "🗂 หน้ารายการ: เลือกหมวดครบทั้งกลุ่ม เหลือชิปเดียว",
+        "✨ ปรับการแสดงผลและแก้บั๊กหลายจุด"
+      ],
+      "en": {
+        "date": "5 December 2026",
+        "title": "📆 To pay: 12-month overview\n📸 Import installment bills from screenshots",
+        "highlights": [
+          {
+            "icon": "📆",
+            "title": "To pay: a 12-month overview",
+            "detail": "Monthly bar chart + total · view it alongside income",
+            "link": "obligationsOverview"
+          },
+          {
+            "icon": "📸",
+            "title": "Import installment bills from screenshots",
+            "detail": "e.g. SPayLater · review every month before saving, see past imports"
+          }
+        ],
+        "items": [
+          "💳 Adjust a card's balance to match its bill",
+          "🧾 Merge a slip into an entry you planned ahead",
+          "🔁 Sharper \"possible duplicate\" tags: different slips aren't tagged",
+          "🗂 Transactions: a whole category group shows as one chip",
+          "✨ Display tweaks and bug fixes"
+        ]
+      }
+    },
+    {
       "version": "3.4.0",
       "date": "30 พฤศจิกายน 2569",
       "title": "📊 สรุปรายการประจำ มีกราฟแท่ง\n📅 ปฏิทินโชว์รายการจดล่วงหน้า",
@@ -9,7 +58,8 @@
         {
           "icon": "📊",
           "title": "สรุปรายการประจำ มีกราฟแท่งเทียบปีก่อน",
-          "detail": "เห็นแต่ละเดือนเทียบกับเดือนเดียวกันของปีก่อน"
+          "detail": "เห็นแต่ละเดือนเทียบกับเดือนเดียวกันของปีก่อน",
+          "link": "recurringReport"
         },
         {
           "icon": "📅",
@@ -30,7 +80,8 @@
           {
             "icon": "📊",
             "title": "Recurring summary with a bar chart vs last year",
-            "detail": "See each month against the same month a year ago"
+            "detail": "See each month against the same month a year ago",
+            "link": "recurringReport"
           },
           {
             "icon": "📅",
@@ -159,7 +210,8 @@
         {
           "icon": "🖼️",
           "title": "เฝ้าสลิปใหม่ในคลัง",
-          "detail": "แอปเฝ้าคลังรูปให้ เจอสลิปใหม่แล้วแจ้ง · เลือกอ่านได้ทีละหลายใบ"
+          "detail": "แอปเฝ้าคลังรูปให้ เจอสลิปใหม่แล้วแจ้ง · เลือกอ่านได้ทีละหลายใบ",
+          "link": "librarySlip"
         },
         {
           "icon": "🇱🇦",
@@ -184,7 +236,8 @@
           {
             "icon": "🖼️",
             "title": "Watch Photos for new slips",
-            "detail": "The app watches your photos and lets you know when a new slip lands · read several at once"
+            "detail": "The app watches your photos and lets you know when a new slip lands · read several at once",
+            "link": "librarySlip"
           },
           {
             "icon": "🇱🇦",
@@ -212,7 +265,8 @@
         {
           "icon": "📊",
           "title": "สรุปเดือน",
-          "detail": "หน้าเดียวเห็นทั้งเดือน · ส่งออกเป็น PDF"
+          "detail": "หน้าเดียวเห็นทั้งเดือน · ส่งออกเป็น PDF",
+          "link": "monthSummary"
         },
         {
           "icon": "📌",
@@ -222,7 +276,8 @@
         {
           "icon": "🧩",
           "title": "ปรับแต่งวิดเจ็ต",
-          "detail": "เลือกเลขใหญ่และบรรทัดรอง"
+          "detail": "เลือกเลขใหญ่และบรรทัดรอง",
+          "link": "widget"
         },
         {
           "icon": "⚡",
@@ -232,7 +287,8 @@
         {
           "icon": "🎨",
           "title": "สีธีมเพิ่ม 14 สี",
-          "detail": "วิดเจ็ตเปลี่ยนสีตามธีมหรือเลือกเอง · ลองดูก่อนซื้อได้"
+          "detail": "วิดเจ็ตเปลี่ยนสีตามธีมหรือเลือกเอง · ลองดูก่อนซื้อได้",
+          "link": "theme"
         }
       ],
       "items": [
@@ -251,7 +307,8 @@
           {
             "icon": "📊",
             "title": "Monthly summary",
-            "detail": "The whole month on one page · export as PDF"
+            "detail": "The whole month on one page · export as PDF",
+            "link": "monthSummary"
           },
           {
             "icon": "📌",
@@ -261,7 +318,8 @@
           {
             "icon": "🧩",
             "title": "Customize the widget",
-            "detail": "Pick the big number and the second line"
+            "detail": "Pick the big number and the second line",
+            "link": "widget"
           },
           {
             "icon": "⚡",
@@ -271,7 +329,8 @@
           {
             "icon": "🎨",
             "title": "14 more theme colors",
-            "detail": "The widget follows the theme or a color you pick · try before you buy"
+            "detail": "The widget follows the theme or a color you pick · try before you buy",
+            "link": "theme"
           }
         ],
         "items": [
@@ -293,7 +352,8 @@
         {
           "icon": "🗂️",
           "title": "กลุ่มหมวด",
-          "detail": "รวมหลายหมวดเป็นก้อน · ลากเรียงเอง · ตั้งงบตามกลุ่ม"
+          "detail": "รวมหลายหมวดเป็นก้อน · ลากเรียงเอง · ตั้งงบตามกลุ่ม",
+          "link": "categoryGroups"
         },
         {
           "icon": "♾️",
@@ -318,7 +378,8 @@
         {
           "icon": "🏦",
           "title": "เงินเข้าใกล้เกณฑ์สรรพากร",
-          "detail": "เตือนก่อนถึงเกณฑ์ · จัดบัญชีเป็นกลุ่มธนาคาร"
+          "detail": "เตือนก่อนถึงเกณฑ์ · จัดบัญชีเป็นกลุ่มธนาคาร",
+          "link": "incomingYear"
         }
       ],
       "items": [
@@ -338,7 +399,8 @@
           {
             "icon": "🗂️",
             "title": "Category groups",
-            "detail": "Put categories together · drag into your order · budget by group"
+            "detail": "Put categories together · drag into your order · budget by group",
+            "link": "categoryGroups"
           },
           {
             "icon": "♾️",
@@ -363,7 +425,8 @@
           {
             "icon": "🏦",
             "title": "Money in near tax thresholds",
-            "detail": "A heads-up before the threshold · accounts grouped by bank"
+            "detail": "A heads-up before the threshold · accounts grouped by bank",
+            "link": "incomingYear"
           }
         ],
         "items": [
@@ -386,7 +449,8 @@
         {
           "icon": "🧾",
           "title": "สรุปไว้ยื่นภาษี",
-          "detail": "รายรับทั้งปีแยกหมวด · หัก ณ ที่จ่าย · รายการที่ทำเครื่องหมายลดหย่อน · ไปต่อที่ e-Filing"
+          "detail": "รายรับทั้งปีแยกหมวด · หัก ณ ที่จ่าย · รายการที่ทำเครื่องหมายลดหย่อน · ไปต่อที่ e-Filing",
+          "link": "tax"
         },
         {
           "icon": "👛",
@@ -416,7 +480,8 @@
           {
             "icon": "🧾",
             "title": "Tax filing summary",
-            "detail": "A year of income by category · tax withheld · entries marked as deductible · then on to e-Filing"
+            "detail": "A year of income by category · tax withheld · entries marked as deductible · then on to e-Filing",
+            "link": "tax"
           },
           {
             "icon": "👛",
@@ -526,7 +591,8 @@
         {
           "icon": "🏷️",
           "title": "แท็ก",
-          "detail": "ติดได้หลายแท็กต่อรายการ · ดูยอดรวมตามแท็ก · ติดให้รายการเก่าได้"
+          "detail": "ติดได้หลายแท็กต่อรายการ · ดูยอดรวมตามแท็ก · ติดให้รายการเก่าได้",
+          "link": "tags"
         },
         {
           "icon": "📅",
@@ -536,12 +602,14 @@
         {
           "icon": "🎯",
           "title": "งบ",
-          "detail": "“วันนี้ใช้ได้อีก” คิดสดตามที่ใช้จริง · งบรายปีตามปีการเงิน · ติดดาวขึ้นหน้าหลักได้แม้มีงบใบเดียว"
+          "detail": "“วันนี้ใช้ได้อีก” คิดสดตามที่ใช้จริง · งบรายปีตามปีการเงิน · ติดดาวขึ้นหน้าหลักได้แม้มีงบใบเดียว",
+          "link": "budgets"
         },
         {
           "icon": "⌨️",
           "title": "ปรับแป้นพิมพ์ได้",
-          "detail": "เลือกแสดงหรือซ่อนปุ่มลัด งวดผ่อน · สมุด · เพื่อใคร · แท็ก ได้ที่ ตั้งค่า → ปรับแต่งแป้นพิมพ์"
+          "detail": "เลือกแสดงหรือซ่อนปุ่มลัด งวดผ่อน · สมุด · เพื่อใคร · แท็ก ได้ที่ ตั้งค่า → ปรับแต่งแป้นพิมพ์",
+          "link": "keypad"
         }
       ],
       "items": [
@@ -559,7 +627,8 @@
           {
             "icon": "🏷️",
             "title": "Tags",
-            "detail": "Several tags per entry · totals by tag · tag older entries too"
+            "detail": "Several tags per entry · totals by tag · tag older entries too",
+            "link": "tags"
           },
           {
             "icon": "📅",
@@ -569,12 +638,14 @@
           {
             "icon": "🎯",
             "title": "Budgets",
-            "detail": "“Left today” follows what you actually spend · yearly budgets follow your financial year · star a budget to Home even if it's your only one"
+            "detail": "“Left today” follows what you actually spend · yearly budgets follow your financial year · star a budget to Home even if it's your only one",
+            "link": "budgets"
           },
           {
             "icon": "⌨️",
             "title": "Customize the keypad",
-            "detail": "Show or hide the Installment · Pocket · For whom · Tags shortcuts in Settings → Customize keypad"
+            "detail": "Show or hide the Installment · Pocket · For whom · Tags shortcuts in Settings → Customize keypad",
+            "link": "keypad"
           }
         ],
         "items": [
@@ -674,7 +745,8 @@
         {
           "icon": "🏦",
           "title": "เงินเข้ารายปีทุกบัญชี",
-          "detail": "นับฝากและรับโอนทั้งปี เทียบกับเกณฑ์ที่ธนาคารต้องรายงานกรมสรรพากร"
+          "detail": "นับฝากและรับโอนทั้งปี เทียบกับเกณฑ์ที่ธนาคารต้องรายงานกรมสรรพากร",
+          "link": "incomingYear"
         },
         {
           "icon": "🧮",
@@ -708,7 +780,8 @@
           {
             "icon": "🏦",
             "title": "Yearly incoming for every account",
-            "detail": "Counts deposits and transfers in for the whole year, against the thresholds banks must report to the Revenue Department"
+            "detail": "Counts deposits and transfers in for the whole year, against the thresholds banks must report to the Revenue Department",
+            "link": "incomingYear"
           },
           {
             "icon": "🧮",
