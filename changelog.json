@@ -15,7 +15,8 @@
         {
           "icon": "📸",
           "title": "นำเข้าบิลผ่อนจากภาพหน้าจอ",
-          "detail": "เช่น SPayLater · ตรวจทุกเดือนก่อนบันทึก ดูประวัติย้อนหลังได้"
+          "detail": "เช่น SPayLater · ตรวจทุกเดือนก่อนบันทึก ดูประวัติย้อนหลังได้",
+          "link": "billImport"
         }
       ],
       "items": [
@@ -38,7 +39,8 @@
           {
             "icon": "📸",
             "title": "Import installment bills from screenshots",
-            "detail": "e.g. SPayLater · review every month before saving, see past imports"
+            "detail": "e.g. SPayLater · review every month before saving, see past imports",
+            "link": "billImport"
           }
         ],
         "items": [
