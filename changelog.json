@@ -9,7 +9,7 @@
         {
           "icon": "📆",
           "title": "ต้องจ่าย: ภาพรวม 12 เดือนข้างหน้า",
-          "detail": "กราฟแท่งรายเดือน + ยอดรวม · เปิดดูคู่กับรายรับได้",
+          "detail": "กราฟแท่งรายเดือน + ยอดรวม · ดูคู่กับรายรับ และต่อเส้นจากเงินที่มีได้",
           "link": "obligationsOverview"
         },
         {
@@ -20,7 +20,8 @@
         }
       ],
       "items": [
-        "💳 ปรับยอดบัตรให้ตรงกับบิลได้",
+        "🗓 งวดที่ตัดบัตรขึ้นในเดือนที่บิลบัตรครบ",
+  "💳 ปรับยอดบัตรให้ตรงกับบิลได้",
         "🧾 รวมสลิปเข้ารายการที่จดล่วงหน้าไว้ได้",
         "🔁 ป้าย \"อาจซ้ำ\" แม่นขึ้น สลิปคนละใบไม่ติดป้าย",
         "🗂 หน้ารายการ: เลือกหมวดครบทั้งกลุ่ม เหลือชิปเดียว",
@@ -33,7 +34,7 @@
           {
             "icon": "📆",
             "title": "To pay: a 12-month overview",
-            "detail": "Monthly bar chart + total · view it alongside income",
+            "detail": "Monthly bars + total · add income and a line from the money you have",
             "link": "obligationsOverview"
           },
           {
@@ -44,7 +45,8 @@
           }
         ],
         "items": [
-          "💳 Adjust a card's balance to match its bill",
+          "🗓 Card installments show in the month their bill is due",
+   "💳 Adjust a card's balance to match its bill",
           "🧾 Merge a slip into an entry you planned ahead",
           "🔁 Sharper \"possible duplicate\" tags: different slips aren't tagged",
           "🗂 Transactions: a whole category group shows as one chip",
