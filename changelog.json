@@ -2,6 +2,55 @@
   "$schema_note": "Lives at https://doospend.com/changelog.json. Deploy alongside the rest of the docs (cp docs/*.json ../doospend-docs/ && git push). The DooSpend iOS app fetches this on launch and shows WhatsNewSheet whenever lastSeenVersion != version. To skip showing a release (e.g. patch with no user-visible changes), just omit its entry from the versions array. Every entry MUST carry an \"en\" object (title/date/items) — the app shows it when the user picks English; without it the popup falls back to Thai.",
   "versions": [
     {
+      "version": "3.6.0",
+      "date": "11 ธันวาคม 2569",
+      "title": "🔗 ผูกบัญชีจากสลิป\n↔️ เลือกบัญชีแบบเลื่อนซ้ายขวา",
+      "highlights": [
+        {
+          "icon": "🔗",
+          "title": "ผูกบัญชีจากสลิป",
+          "detail": "เลือกสลิปตัวอย่างที่หน้าบัญชีธนาคาร สลิปใบต่อไปที่เลขเดียวกันได้บัญชีนั้นเอง"
+        },
+        {
+          "icon": "↔️",
+          "title": "เลือกบัญชีแบบเลื่อนซ้ายขวา",
+          "detail": "หน้าจดและหน้าตรวจสอบ · เปิดได้ที่ ปรับแต่งหน้าจด"
+        }
+      ],
+      "items": [
+        "🎯 แถวบัญชีเงินออมมีป้ายบอก",
+        "📂 หาสลิปในคลัง: เลือกโฟลเดอร์จากรายการ",
+        "✨ ปรับการแสดงผลและแก้บั๊กหลายจุด"
+      ],
+      "androidOnlyItems": [
+        "📂 หาสลิปในคลัง: เลือกโฟลเดอร์จากรายการ"
+      ],
+      "en": {
+        "date": "11 December 2026",
+        "title": "🔗 Link accounts from slips\n↔️ Pick accounts from a scrolling strip",
+        "highlights": [
+          {
+            "icon": "🔗",
+            "title": "Link accounts from slips",
+            "detail": "Pick a sample slip on a bank account. Later slips with the same number get that account."
+          },
+          {
+            "icon": "↔️",
+            "title": "Pick accounts from a scrolling strip",
+            "detail": "On the add and review screens · turn it on in Customize entry screen"
+          }
+        ],
+        "items": [
+          "🎯 Savings accounts are tagged in account rows",
+          "📂 Library slips: choose folders from a list",
+          "✨ Display tweaks and bug fixes"
+        ],
+        "androidOnlyItems": [
+          "📂 Library slips: choose folders from a list"
+        ]
+      }
+    },
+    {
       "version": "3.5.0",
       "date": "7 ธันวาคม 2569",
       "title": "📆 ต้องจ่าย: ภาพรวม 12 เดือน\n📸 นำเข้าบิลผ่อนจากภาพหน้าจอ",
