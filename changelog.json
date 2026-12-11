@@ -9,12 +9,14 @@
         {
           "icon": "🔗",
           "title": "ผูกบัญชีจากสลิป",
-          "detail": "เลือกสลิปตัวอย่างที่หน้าบัญชีธนาคาร สลิปใบต่อไปที่เลขเดียวกันได้บัญชีนั้นเอง"
+          "detail": "เลือกสลิปตัวอย่างที่หน้าบัญชีธนาคาร สลิปใบต่อไปที่เลขเดียวกันได้บัญชีนั้นเอง",
+          "link": "slipLink"
         },
         {
           "icon": "↔️",
           "title": "เลือกบัญชีแบบเลื่อนซ้ายขวา",
-          "detail": "หน้าจดและหน้าตรวจสอบ · เปิดได้ที่ ปรับแต่งหน้าจด"
+          "detail": "หน้าจดและหน้าตรวจสอบ · เปิดได้ที่ ปรับแต่งหน้าจด",
+          "link": "accountScroll"
         }
       ],
       "items": [
@@ -32,12 +34,14 @@
           {
             "icon": "🔗",
             "title": "Link accounts from slips",
-            "detail": "Pick a sample slip on a bank account. Later slips with the same number get that account."
+            "detail": "Pick a sample slip on a bank account. Later slips with the same number get that account.",
+            "link": "slipLink"
           },
           {
             "icon": "↔️",
             "title": "Pick accounts from a scrolling strip",
-            "detail": "On the add and review screens · turn it on in Customize entry screen"
+            "detail": "On the add and review screens · turn it on in Customize entry screen",
+            "link": "accountScroll"
           }
         ],
         "items": [
