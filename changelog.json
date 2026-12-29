@@ -2,6 +2,51 @@
   "$schema_note": "Lives at https://doospend.com/changelog.json. Deploy alongside the rest of the docs (cp docs/*.json ../doospend-docs/ && git push). The DooSpend iOS app fetches this on launch and shows WhatsNewSheet whenever lastSeenVersion != version. To skip showing a release (e.g. patch with no user-visible changes), just omit its entry from the versions array. Every entry MUST carry an \"en\" object (title/date/items) — the app shows it when the user picks English; without it the popup falls back to Thai.",
   "versions": [
     {
+      "version": "3.7.0",
+      "date": "30 ธันวาคม 2569",
+      "title": "🏠 ผ่อนรถ, บ้าน",
+      "highlights": [
+        {
+          "icon": "🏠",
+          "title": "ผ่อนรถ, บ้าน",
+          "detail": "จดค่างวด ดูยอดค้างและงวดที่จ่ายแล้ว · บ้านคิดดอกตามวันที่จ่ายจริง",
+          "link": "debts"
+        }
+      ],
+      "items": [
+        "🧾 จ่ายงวดหนี้จากรายการที่จดไว้แล้วหรือสลิปในตรวจสอบได้",
+        "🔔 จดจากแจ้งเตือนธนาคารแม่นขึ้น ข้ามโฆษณาและใบแจ้ง",
+        "🏧 เครื่องคิดดอกบัตรกดเงินสด ในเมนูบัตรเครดิต",
+        "🔎 หน้ารายการ: ตัวกรองอยู่มุมซ้ายบน ส่งออกอยู่ในตัวกรอง",
+        "✨ ปรับการแสดงผลและแก้บั๊กหลายจุด"
+      ],
+      "iosOnlyItems": [
+        "🔔 จดจากแจ้งเตือนธนาคารแม่นขึ้น ข้ามโฆษณาและใบแจ้ง"
+      ],
+      "en": {
+        "date": "30 December 2026",
+        "title": "🏠 Car and home loans",
+        "highlights": [
+          {
+            "icon": "🏠",
+            "title": "Car and home loans",
+            "detail": "Record installments, see what's left and how many are paid · home loan interest follows the day you pay",
+            "link": "debts"
+          }
+        ],
+        "items": [
+          "🧾 Pay a loan installment from an existing entry or a slip in Review",
+          "🔔 Bank notifications: ads and bill notices are skipped",
+          "🏧 Cash card interest calculator, in the credit card menu",
+          "🔎 Transactions: filters are at the top left, export is inside them",
+          "✨ Display tweaks and bug fixes"
+        ],
+        "iosOnlyItems": [
+          "🔔 Bank notifications: ads and bill notices are skipped"
+        ]
+      }
+    },
+    {
       "version": "3.6.0",
       "date": "11 ธันวาคม 2569",
       "title": "🔗 ผูกบัญชีจากสลิป\n↔️ เลือกบัญชีแบบเลื่อนซ้ายขวา",
@@ -74,7 +119,7 @@
       ],
       "items": [
         "🗓 งวดที่ตัดบัตรขึ้นในเดือนที่บิลบัตรครบ",
-  "💳 ปรับยอดบัตรให้ตรงกับบิลได้",
+        "💳 ปรับยอดบัตรให้ตรงกับบิลได้",
         "🧾 รวมสลิปเข้ารายการที่จดล่วงหน้าไว้ได้",
         "🔁 ป้าย \"อาจซ้ำ\" แม่นขึ้น สลิปคนละใบไม่ติดป้าย",
         "🗂 หน้ารายการ: เลือกหมวดครบทั้งกลุ่ม เหลือชิปเดียว",
@@ -99,7 +144,7 @@
         ],
         "items": [
           "🗓 Card installments show in the month their bill is due",
-   "💳 Adjust a card's balance to match its bill",
+          "💳 Adjust a card's balance to match its bill",
           "🧾 Merge a slip into an entry you planned ahead",
           "🔁 Sharper \"possible duplicate\" tags: different slips aren't tagged",
           "🗂 Transactions: a whole category group shows as one chip",
